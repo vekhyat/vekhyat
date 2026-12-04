@@ -1,6 +1,6 @@
 {
   "user": "vekhyat",
-  "snapshot": "2026-12-03",
+  "snapshot": "2026-12-04",
   "days": [
     {
       "date": "2025-11-30",
@@ -1844,16 +1844,21 @@
     },
     {
       "date": "2026-12-03",
+      "level": 1,
+      "count": 2
+    },
+    {
+      "date": "2026-12-04",
       "level": 0,
       "count": 0
     }
   ],
-  "public_repositories": 14,
+  "public_repositories": 15,
   "public_stars": 1,
   "repository_primary_languages": {
     "Python": 6,
     "Go": 1,
-    "C++": 3,
+    "C++": 4,
     "HTML": 2,
     "QML": 1,
     "Rust": 1
@@ -1889,16 +1894,16 @@
     }
   ],
   "latest_commit": {
-    "repo": "git-guide",
-    "url": "https://github.com/vekhyat/git-guide/commit/c9487ce5d3e10175fbf9cf380a3cbb19f962bb80",
-    "message": "Update README link to use HTTPS",
-    "date": "2026-11-13"
+    "repo": "os-lab-eval",
+    "url": "https://github.com/vekhyat/os-lab-eval/commit/b1f3074497e80b05d923e840069b149878df3e2d",
+    "message": "Add FCFS, SJF, SRTF and Banker's algorithm programs",
+    "date": "2026-12-03"
   },
   "streaks": {
-    "current": 0,
+    "current": 1,
     "longest": 11,
-    "total": 842,
-    "active_days": 89,
+    "total": 844,
+    "active_days": 90,
     "busiest_day": "2026-08-01",
     "busiest_count": 67
   }
