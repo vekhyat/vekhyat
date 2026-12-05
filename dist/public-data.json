@@ -1,6 +1,6 @@
 {
   "user": "vekhyat",
-  "snapshot": "2026-12-04",
+  "snapshot": "2026-12-05",
   "days": [
     {
       "date": "2025-11-30",
@@ -1851,6 +1851,11 @@
       "date": "2026-12-04",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "level": 1,
+      "count": 2
     }
   ],
   "public_repositories": 15,
@@ -1894,16 +1899,16 @@
     }
   ],
   "latest_commit": {
-    "repo": "os-lab-eval",
-    "url": "https://github.com/vekhyat/os-lab-eval/commit/b1f3074497e80b05d923e840069b149878df3e2d",
-    "message": "Add FCFS, SJF, SRTF and Banker's algorithm programs",
-    "date": "2026-12-03"
+    "repo": "omarchy-glide",
+    "url": "https://github.com/vekhyat/omarchy-glide/commit/e5b6953b2fe9a2069b96fca92aed3096610c0558",
+    "message": "Glide 2.0.0: rename from Swipe Switcher; one-click setup; Alt+Tab settings",
+    "date": "2026-12-05"
   },
   "streaks": {
     "current": 1,
     "longest": 11,
-    "total": 844,
-    "active_days": 90,
+    "total": 846,
+    "active_days": 91,
     "busiest_day": "2026-08-01",
     "busiest_count": 67
   }
