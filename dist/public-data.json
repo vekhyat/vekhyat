@@ -1,6 +1,6 @@
 {
   "user": "vekhyat",
-  "snapshot": "2026-12-06",
+  "snapshot": "2026-12-07",
   "days": [
     {
       "date": "2025-12-07",
@@ -1824,11 +1824,16 @@
     },
     {
       "date": "2026-12-06",
-      "level": 0,
-      "count": 0
+      "level": 2,
+      "count": 17
+    },
+    {
+      "date": "2026-12-07",
+      "level": 1,
+      "count": 4
     }
   ],
-  "public_repositories": 15,
+  "public_repositories": 17,
   "public_stars": 1,
   "repository_primary_languages": {
     "Python": 6,
@@ -1870,15 +1875,15 @@
   ],
   "latest_commit": {
     "repo": "omarchy-glide",
-    "url": "https://github.com/vekhyat/omarchy-glide/commit/e5b6953b2fe9a2069b96fca92aed3096610c0558",
-    "message": "Glide 2.0.0: rename from Swipe Switcher; one-click setup; Alt+Tab settings",
-    "date": "2026-12-05"
+    "url": "https://github.com/vekhyat/omarchy-glide/commit/8a2f61a9f0077fe9e4da9b3c06fc655a0f85df0e",
+    "message": "Glide 2.1.0: Both order (previews on screen, steps most recent first); Alt+Tab on/off switch that adds or removes the bindings.lua lines",
+    "date": "2026-12-07"
   },
   "streaks": {
-    "current": 1,
+    "current": 3,
     "longest": 11,
-    "total": 846,
-    "active_days": 91,
+    "total": 867,
+    "active_days": 93,
     "busiest_day": "2026-08-01",
     "busiest_count": 67
   }
