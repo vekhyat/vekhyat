@@ -1,6 +1,6 @@
 {
   "user": "vekhyat",
-  "snapshot": "2026-12-14",
+  "snapshot": "2026-12-15",
   "days": [
     {
       "date": "2025-12-14",
@@ -239,7 +239,7 @@
     },
     {
       "date": "2026-01-30",
-      "level": 4,
+      "level": 3,
       "count": 60
     },
     {
@@ -274,7 +274,7 @@
     },
     {
       "date": "2026-02-06",
-      "level": 2,
+      "level": 1,
       "count": 17
     },
     {
@@ -1154,7 +1154,7 @@
     },
     {
       "date": "2026-08-01",
-      "level": 4,
+      "level": 3,
       "count": 67
     },
     {
@@ -1474,12 +1474,12 @@
     },
     {
       "date": "2026-10-04",
-      "level": 2,
+      "level": 1,
       "count": 24
     },
     {
       "date": "2026-10-05",
-      "level": 2,
+      "level": 1,
       "count": 26
     },
     {
@@ -1549,7 +1549,7 @@
     },
     {
       "date": "2026-10-19",
-      "level": 2,
+      "level": 1,
       "count": 20
     },
     {
@@ -1574,12 +1574,12 @@
     },
     {
       "date": "2026-10-24",
-      "level": 2,
+      "level": 1,
       "count": 21
     },
     {
       "date": "2026-10-25",
-      "level": 2,
+      "level": 1,
       "count": 26
     },
     {
@@ -1599,7 +1599,7 @@
     },
     {
       "date": "2026-10-29",
-      "level": 2,
+      "level": 1,
       "count": 18
     },
     {
@@ -1614,7 +1614,7 @@
     },
     {
       "date": "2026-11-01",
-      "level": 3,
+      "level": 2,
       "count": 37
     },
     {
@@ -1634,7 +1634,7 @@
     },
     {
       "date": "2026-11-05",
-      "level": 3,
+      "level": 2,
       "count": 36
     },
     {
@@ -1654,12 +1654,12 @@
     },
     {
       "date": "2026-11-09",
-      "level": 4,
+      "level": 2,
       "count": 52
     },
     {
       "date": "2026-11-10",
-      "level": 4,
+      "level": 3,
       "count": 63
     },
     {
@@ -1674,12 +1674,12 @@
     },
     {
       "date": "2026-11-13",
-      "level": 3,
+      "level": 2,
       "count": 39
     },
     {
       "date": "2026-11-14",
-      "level": 2,
+      "level": 1,
       "count": 24
     },
     {
@@ -1789,8 +1789,8 @@
     },
     {
       "date": "2026-12-06",
-      "level": 2,
-      "count": 17
+      "level": 1,
+      "count": 16
     },
     {
       "date": "2026-12-07",
@@ -1829,19 +1829,24 @@
     },
     {
       "date": "2026-12-14",
-      "level": 0,
-      "count": 0
+      "level": 4,
+      "count": 118
+    },
+    {
+      "date": "2026-12-15",
+      "level": 2,
+      "count": 54
     }
   ],
   "public_repositories": 17,
-  "public_stars": 1,
+  "public_stars": 4,
   "repository_primary_languages": {
     "Python": 6,
     "Go": 1,
     "C++": 4,
     "HTML": 2,
-    "QML": 1,
-    "Rust": 1
+    "Rust": 2,
+    "QML": 1
   },
   "pinned": [
     {
@@ -1874,17 +1879,17 @@
     }
   ],
   "latest_commit": {
-    "repo": "omarchy-glide",
-    "url": "https://github.com/vekhyat/omarchy-glide/commit/8a2f61a9f0077fe9e4da9b3c06fc655a0f85df0e",
-    "message": "Glide 2.1.0: Both order (previews on screen, steps most recent first); Alt+Tab on/off switch that adds or removes the bindings.lua lines",
-    "date": "2026-12-07"
+    "repo": "lyra",
+    "url": "https://github.com/vekhyat/lyra/commit/9dcddfa5b519c55f93aac12e07bb8f3e7c6eee50",
+    "message": "Initial release of Lyra v0.1.0",
+    "date": "2026-12-15"
   },
   "streaks": {
-    "current": 0,
+    "current": 2,
     "longest": 11,
-    "total": 867,
-    "active_days": 93,
-    "busiest_day": "2026-08-01",
-    "busiest_count": 67
+    "total": 1038,
+    "active_days": 95,
+    "busiest_day": "2026-12-14",
+    "busiest_count": 118
   }
 }
