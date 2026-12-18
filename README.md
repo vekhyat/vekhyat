@@ -1,10 +1,13 @@
 <!-- pinned:start -->
 <a href="https://vekhyat.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/header.svg"><img src="./dist/header.svg" width="100%" alt="Vekhyat Jain. Mobile apps, desktop tools, and ML experiments. Exploring machine learning, theoretical computer science, and programming languages."></picture></a>
 <p align="center">
-<a href="https://github.com/vekhyat/SatQuery-AI"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-1.svg"><img src="./dist/card-1.svg" width="24%" alt="SatQuery-AI. Ask a satellite a question. Change detection, optical against SAR, and a trace of how each answer was formed. Python."></picture></a>
-<a href="https://github.com/vekhyat/Auralis"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-2.svg"><img src="./dist/card-2.svg" width="24%" alt="Auralis. Lossless audio from a link. Search music and download FLAC from a streaming link, in a Go desktop app. Go."></picture></a>
-<a href="https://github.com/vekhyat/git-guide"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-3.svg"><img src="./dist/card-3.svg" width="24%" alt="git-guide. Git, explained visually. Commands, branches, remotes, and undo. Quick or detailed, fully offline. HTML."></picture></a>
-<a href="https://github.com/vekhyat/agent-hub"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-4.svg"><img src="./dist/card-4.svg" width="24%" alt="agent-hub. Agents that start agents. A CLI your coding agent uses to start Claude, Codex and Grok helpers, then collect their reports. Python."></picture></a>
+<a href="https://github.com/vekhyat/lyra"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-1.svg"><img src="./dist/card-1.svg" width="32%" alt="lyra. Native Apple Music desk… Plays Hi-Res Lossless ALAC straight to PipeWire. Rust."></picture></a>
+<a href="https://github.com/vekhyat/SatQuery-AI"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-2.svg"><img src="./dist/card-2.svg" width="32%" alt="SatQuery-AI. Ask a satellite a question. Change detection, optical against SAR, and a trace of how each answer was formed. Python."></picture></a>
+<a href="https://github.com/vekhyat/Auralis"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-3.svg"><img src="./dist/card-3.svg" width="32%" alt="Auralis. Lossless audio from a link. Search music and download FLAC from a streaming link, in a Go desktop app. Go."></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/vekhyat/git-guide"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-4.svg"><img src="./dist/card-4.svg" width="48%" alt="git-guide. Git, explained visually. Commands, branches, remotes, and undo. Quick or detailed, fully offline. HTML."></picture></a>
+<a href="https://github.com/vekhyat/agent-hub"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-5.svg"><img src="./dist/card-5.svg" width="48%" alt="agent-hub. Agents that start agents. A CLI your coding agent uses to start Claude, Codex and Grok helpers, then collect their reports. Python."></picture></a>
 </p>
 <!-- pinned:end -->
 

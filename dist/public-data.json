@@ -1,6 +1,6 @@
 {
   "user": "vekhyat",
-  "snapshot": "2026-12-17",
+  "snapshot": "2026-12-18",
   "days": [
     {
       "date": "2025-12-14",
@@ -1844,12 +1844,17 @@
     },
     {
       "date": "2026-12-17",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 22
+    },
+    {
+      "date": "2026-12-18",
+      "level": 1,
+      "count": 21
     }
   ],
   "public_repositories": 17,
-  "public_stars": 51,
+  "public_stars": 66,
   "repository_primary_languages": {
     "Python": 6,
     "Go": 1,
@@ -1859,6 +1864,13 @@
     "QML": 1
   },
   "pinned": [
+    {
+      "name": "lyra",
+      "url": "https://github.com/vekhyat/lyra",
+      "description": "Native Apple Music desktop app for Linux, written in Rust. Plays Hi-Res Lossless ALAC straight to PipeWire.",
+      "stars": 65,
+      "language": "Rust"
+    },
     {
       "name": "SatQuery-AI",
       "url": "https://github.com/vekhyat/SatQuery-AI",
@@ -1890,15 +1902,15 @@
   ],
   "latest_commit": {
     "repo": "lyra",
-    "url": "https://github.com/vekhyat/lyra/commit/f4ccf410e30d572ba53d5508c2366d68012eca94",
-    "message": "Add library and playlist features to the roadmap",
-    "date": "2026-12-16"
+    "url": "https://github.com/vekhyat/lyra/commit/b78bcb6084ac4c64692160b29db2740248f8315b",
+    "message": "Merge pull request #13 from Doghouse-Mike/feat/library-uploads",
+    "date": "2026-12-18"
   },
   "streaks": {
-    "current": 3,
+    "current": 5,
     "longest": 11,
-    "total": 1079,
-    "active_days": 96,
+    "total": 1122,
+    "active_days": 98,
     "busiest_day": "2026-12-14",
     "busiest_count": 118
   }
