@@ -1,6 +1,6 @@
 {
   "user": "vekhyat",
-  "snapshot": "2026-12-20",
+  "snapshot": "2026-12-21",
   "days": [
     {
       "date": "2025-12-21",
@@ -1826,10 +1826,15 @@
       "date": "2026-12-20",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "level": 0,
+      "count": 0
     }
   ],
   "public_repositories": 17,
-  "public_stars": 83,
+  "public_stars": 89,
   "repository_primary_languages": {
     "Python": 6,
     "Go": 1,
@@ -1843,7 +1848,7 @@
       "name": "lyra",
       "url": "https://github.com/vekhyat/lyra",
       "description": "Native Apple Music desktop app for Linux, written in Rust. Plays Hi-Res Lossless ALAC straight to PipeWire.",
-      "stars": 82,
+      "stars": 88,
       "language": "Rust"
     },
     {
@@ -1882,7 +1887,7 @@
     "date": "2026-12-18"
   },
   "streaks": {
-    "current": 6,
+    "current": 0,
     "longest": 11,
     "total": 1141,
     "active_days": 99,
