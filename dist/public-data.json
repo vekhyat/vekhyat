@@ -1,6 +1,6 @@
 {
   "user": "vekhyat",
-  "snapshot": "2026-12-25",
+  "snapshot": "2026-12-26",
   "days": [
     {
       "date": "2025-12-21",
@@ -1849,8 +1849,13 @@
     },
     {
       "date": "2026-12-25",
-      "level": 0,
-      "count": 0
+      "level": 2,
+      "count": 36
+    },
+    {
+      "date": "2026-12-26",
+      "level": 1,
+      "count": 23
     }
   ],
   "public_repositories": 17,
@@ -1867,7 +1872,7 @@
     {
       "name": "lyra",
       "url": "https://github.com/vekhyat/lyra",
-      "description": "Native Apple Music app for Linux. Hi-Res Lossless Apple Music client and player in Rust.",
+      "description": "Native Apple Music app for Linux and Windows. Lossless and Hi-Res Lossless Apple Music client and player.",
       "stars": 102,
       "language": "Rust"
     },
@@ -1902,15 +1907,15 @@
   ],
   "latest_commit": {
     "repo": "lyra",
-    "url": "https://github.com/vekhyat/lyra/commit/20aacd355c1375f617d0eaee602532050a0340aa",
-    "message": "fix(app): say that new Last.fm API keys need Pro",
-    "date": "2026-12-24"
+    "url": "https://github.com/vekhyat/lyra/commit/1184a8f61119630333e2ba828ab96a9334a61802",
+    "message": "Update README.md",
+    "date": "2026-12-26"
   },
   "streaks": {
-    "current": 11,
-    "longest": 11,
-    "total": 1367,
-    "active_days": 104,
+    "current": 13,
+    "longest": 13,
+    "total": 1426,
+    "active_days": 106,
     "busiest_day": "2026-12-14",
     "busiest_count": 118
   }
