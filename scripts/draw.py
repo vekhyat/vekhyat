@@ -371,16 +371,16 @@ def card(t, name, r, big):
     picture(name, t, w, h, f'{pretty(r["name"])}. {blurb(r)} {meta(r)}.', body, STACK, 0 if big else 6)
 
 
-GREENS = {  # GitHub's own, so the calendar reads at a glance
-    "light": ("#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"),
-    "dark": ("#151b23", "#033a16", "#196c2e", "#2ea043", "#56d364"),
+SQUARES = {  # GitHub's empty square, then four steps up to the site's violet
+    "light": ("#ebedf0", "#d9cbf5", "#b195e6", "#8a5fd6", "#5b2fae"),
+    "dark": ("#151b23", "#33265c", "#5a429c", "#8465d6", "#b79cff"),
 }
 
 
 def calendar(theme, name, narrow):
     """The contribution calendar as everyone knows it. The squares fill in week by week, and after
     that a wave runs through them every few seconds. No sheet behind it: it sits on GitHub's page."""
-    t, greens, days = THEMES[theme], GREENS[theme], DATA["days"]
+    t, shades, days = THEMES[theme], SQUARES[theme], DATA["days"]
     grey = {"light": "#59636e", "dark": "#9198a1"}[theme]
     first = date.fromisoformat(days[0]["date"])
     offset = first.isoweekday() % 7  # weeks run Sunday to Saturday, as on GitHub
@@ -400,12 +400,12 @@ def calendar(theme, name, narrow):
             label = f'{d["count"]:,} contribution{"" if d["count"] == 1 else "s"} on {day.day} {day:%B %Y}'
             # One group pops in, the inner one waves, so the two movements never fight.
             full += (f'<g class="in" style="animation-delay:{.2 + week * .032 + row * .02:.2f}s"><rect class="wave" style="animation-delay:{2.6 + week * .045 + row * .03:.2f}s" '
-                     f'x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2" fill="{greens[min(4, d["level"])]}"><title>{label}</title></rect></g>')
+                     f'x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2" fill="{shades[min(4, d["level"])]}"><title>{label}</title></rect></g>')
         if (not months or months[-1][1] != day.month) and row == 0:
             months.append((week, day.month, f"{day:%b}"))
     if len(months) > 1 and months[1][0] - months[0][0] < 3:
         months.pop(0)  # a sliver of a month has no room for its name
-    body = f'<path d="{empty}" fill="{greens[0]}"/>{full}'
+    body = f'<path d="{empty}" fill="{shades[0]}"/>{full}'
     body += "".join(write(left + week * pitch, 15, label, TEXT, 13, grey) for week, _, label in months if week < shown - 1)
     body += "".join(write(left - 7, top + row * pitch + 10, label, TEXT, 12.5, grey, "end") for row, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")))
     s, y = DATA["streaks"], h - 9
@@ -414,7 +414,7 @@ def calendar(theme, name, narrow):
     x = w - 5 * pitch - 2 - width("More", TEXT, 12.5) - 7
     if not narrow:
         body += write(x - 6, y, "Less", TEXT, 12.5, grey, "end") + write(w - 2, y, "More", TEXT, 12.5, grey, "end")
-        body += "".join(f'<rect x="{x + i * pitch:.1f}" y="{y - 10.5}" width="{cell}" height="{cell}" rx="2" fill="{g}"/>' for i, g in enumerate(greens))
+        body += "".join(f'<rect x="{x + i * pitch:.1f}" y="{y - 10.5}" width="{cell}" height="{cell}" rx="2" fill="{g}"/>' for i, g in enumerate(shades))
     css = ("@keyframes in{from{opacity:0;transform:scale(.2)}60%{transform:scale(1.18)}to{opacity:1;transform:none}}"
            "@keyframes wave{0%,7%,100%{transform:none;filter:none}3%{transform:translateY(-4px) scale(1.12);filter:brightness(1.25)}}"
            ".in,.wave{transform-box:fill-box;transform-origin:center}.in{animation:in .45s ease-out both}.wave{animation:wave 9s ease-in-out infinite}")

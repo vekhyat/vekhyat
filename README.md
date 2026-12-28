@@ -23,11 +23,11 @@ The map is a picture of my attention: the deeper a basin, the more of it has gat
 - [PresentProof](https://vekhyat.com/projects/presentproof) is a team-built attendance system that makes it hard to answer for a friend. My part is the face check.
 - [Quota](https://github.com/vekhyat/quota) shows how much Claude, Codex, and Grok I have left. The answer is never enough.
 
-### The green squares
+### The green squares, but purple
 
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./dist/calendar-narrow-dark.svg"><source media="(max-width: 600px)" srcset="./dist/calendar-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./dist/calendar-dark.svg"><img src="./dist/calendar-light.svg" width="100%" alt="My GitHub contribution calendar for the last year."></picture></p>
 
-The greener the square, the more coffee was involved.
+The more purple the square, the more coffee was involved.
 
 <!-- lately:start -->
 Last seen in [Lyra](https://github.com/vekhyat/lyra/commit/cf4b0ff6ed739ebee5bf4b2b86d7397e2a1fb410) on 28 December. Currently 15 days into a streak, which means nothing, and I check it daily.
