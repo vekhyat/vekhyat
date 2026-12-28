@@ -1829,12 +1829,12 @@
     },
     {
       "date": "2026-12-28",
-      "level": 2,
-      "count": 39
+      "level": 3,
+      "count": 76
     }
   ],
   "public_repositories": 17,
-  "public_stars": 126,
+  "public_stars": 127,
   "repository_primary_languages": {
     "Python": 6,
     "Go": 1,
@@ -1848,48 +1848,53 @@
       "name": "lyra",
       "url": "https://github.com/vekhyat/lyra",
       "description": "Native Apple Music app for Linux and Windows. Lossless and Hi-Res Lossless Apple Music client and player.",
-      "stars": 109,
-      "language": "Rust"
+      "stars": 110,
+      "language": "Rust",
+      "version": "0.7.4"
     },
     {
       "name": "SatQuery-AI",
       "url": "https://github.com/vekhyat/SatQuery-AI",
       "description": "Explore satellite imagery, detect changes, and compare optical/SAR data. A Python + React team project for an ISRO problem statement.",
       "stars": 1,
-      "language": "Python"
+      "language": "Python",
+      "version": null
     },
     {
       "name": "Auralis",
       "url": "https://github.com/vekhyat/Auralis",
       "description": "A Go + Wails desktop app for music search and lossless audio downloads from streaming links. Built on SpotiFLAC.",
       "stars": 2,
-      "language": "Go"
+      "language": "Go",
+      "version": "1.2.1"
     },
     {
       "name": "git-guide",
       "url": "https://github.com/vekhyat/git-guide",
       "description": "An interactive guide to daily Git commands, branches, remotes, and undo.",
       "stars": 1,
-      "language": "HTML"
+      "language": "HTML",
+      "version": null
     },
     {
       "name": "agent-hub",
       "url": "https://github.com/vekhyat/agent-hub",
       "description": "A CLI your coding agent uses to start Claude, Codex, OpenCode and Grok helpers in visible terminals, hand them tasks, and collect their reports.",
       "stars": 1,
-      "language": "Python"
+      "language": "Python",
+      "version": "0.2.0"
     }
   ],
   "latest_commit": {
     "repo": "lyra",
-    "url": "https://github.com/vekhyat/lyra/commit/c852e1e21f0ef753b91fd1997e371f18b7e6833b",
-    "message": "Merge pull request #121 from vekhyat/ryuk/bold-noether-l88l9r",
+    "url": "https://github.com/vekhyat/lyra/commit/cf4b0ff6ed739ebee5bf4b2b86d7397e2a1fb410",
+    "message": "Release the display hold when fullscreen lyrics are hidden",
     "date": "2026-12-28"
   },
   "streaks": {
     "current": 15,
     "longest": 15,
-    "total": 1572,
+    "total": 1609,
     "active_days": 108,
     "busiest_day": "2026-12-14",
     "busiest_count": 118

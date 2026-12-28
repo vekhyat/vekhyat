@@ -8,8 +8,8 @@ on:
     branches: [main]
     paths:
       - "scripts/update_activity.py"
-      - "scripts/build_assets.py"
-      - "scripts/build_static.py"
+      - "scripts/draw.py"
+      - "assets/**"
       - "scripts/pinned_copy.json"
       - ".github/workflows/profile-activity.yml"
 
@@ -28,13 +28,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install font tooling
         run: pip install --quiet "fonttools>=4.50" "brotli>=1.1"
-      - name: Generate contribution graphics and pinned cards
+      - name: Read the public data and draw the profile
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/update_activity.py --user vekhyat
-          python3 scripts/build_assets.py
-          python3 scripts/build_static.py
+          python3 scripts/draw.py
       - name: Commit refreshed graphics
         run: |
           git config user.name "github-actions[bot]"

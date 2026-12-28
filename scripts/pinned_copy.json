@@ -1,61 +1,29 @@
 {
-  "_comment": "Hand-written card copy, keyed by lowercase repo name. Optional title overrides the repo name. Repos not listed get their GitHub description wrapped automatically. The build prints a note when a line had to be shortened.",
-  "ingradient": {
-    "hook": "What's in your food?",
-    "lines": [
-      "Scan a label or barcode.",
-      "OCR on the phone, sourced",
-      "verdicts, encrypted history."
-    ]
+  "_comment": "What each card says, keyed by lowercase repository name. `title` replaces the repository name. Repositories not listed here use their GitHub description. Up to four lines fit; draw.py stops if a text is longer.",
+  "lyra": {
+    "title": "Lyra",
+    "text": "The Apple Music player I always wanted on Linux, with hi-res lossless. It got a little popular, and now I look after it properly."
+  },
+  "agent-hub": {
+    "text": "Lets one coding agent start others as helpers, hand them tasks, and collect their reports. So, management."
+  },
+  "git-guide": {
+    "title": "Git guide",
+    "text": "Git, drawn instead of explained. Commands, branches, remotes, and undo, which is why you came."
+  },
+  "auralis": {
+    "text": "Paste a streaming link, get lossless audio. A desktop app in Go, built on SpotiFLAC."
   },
   "satquery-ai": {
     "title": "SatQuery AI",
-    "hook": "Ask a satellite a question.",
-    "lines": [
-      "Change detection, optical",
-      "against SAR, and a trace of",
-      "how each answer was formed."
-    ]
-  },
-  "auralis": {
-    "hook": "Lossless audio from a link.",
-    "lines": [
-      "Search music and download",
-      "FLAC from a streaming link,",
-      "in a Go desktop app."
-    ]
-  },
-  "git-guide": {
-    "hook": "Git, explained visually.",
-    "lines": [
-      "Commands, branches,",
-      "remotes, and undo. Quick",
-      "or detailed, fully offline."
-    ]
-  },
-  "agent-hub": {
-    "hook": "Agents that start agents.",
-    "lines": [
-      "A CLI your coding agent",
-      "uses to start Claude, Codex",
-      "and Grok helpers, then",
-      "collect their reports."
-    ]
+    "text": "Ask a satellite a question, and see how it reached the answer. A team project for an ISRO problem statement."
   },
   "quota": {
-    "hook": "How much agent is left?",
-    "lines": [
-      "Claude, Codex and Grok limits,",
-      "usage and cost, in the",
-      "desktop bar."
-    ]
+    "title": "Quota",
+    "text": "How much Claude, Codex, and Grok I have left, in one window. The answer is never enough."
   },
-  "omarchy-swipe-switcher": {
-    "hook": "Three fingers, next window.",
-    "lines": [
-      "Windows-style swipe window",
-      "switcher with live previews",
-      "for Hyprland."
-    ]
+  "omarchy-glide": {
+    "title": "Glide",
+    "text": "A three-finger swipe between windows, with live previews that follow your fingers. Alt+Tab too, out of fairness."
   }
 }

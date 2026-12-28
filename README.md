@@ -1,45 +1,38 @@
+<a href="https://vekhyat.com/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./dist/header-narrow-dark.svg"><source media="(max-width: 600px)" srcset="./dist/header-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./dist/header-dark.svg"><img src="./dist/header-light.svg" width="100%" alt="I build what interests me, in Vekhyat Jain's handwriting, beside a contour map of his interests. An idea rolls downhill into machine learning."></picture></a>
+
+I'm Vekhyat. When an idea catches my attention, I get to know it by making something. These days most of that curiosity goes toward machine learning, deep learning, and agentic systems.
+
+The map is a picture of my attention: the deeper a basin, the more of it has gathered there. The violet dot is an idea, and it finds its way down by gradient descent. On [my site](https://vekhyat.com/) you can drop your own, and there is music.
+
 <!-- pinned:start -->
-<a href="https://vekhyat.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/header.svg"><img src="./dist/header.svg" width="100%" alt="Vekhyat Jain. Mobile apps, desktop tools, and ML experiments. Exploring machine learning, theoretical computer science, and programming languages."></picture></a>
 <p align="center">
-<a href="https://github.com/vekhyat/lyra"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-1.svg"><img src="./dist/card-1.svg" width="32%" alt="lyra. Native Apple Music app… Lossless and Hi-Res Lossless Apple Music client and player. Rust."></picture></a>
-<a href="https://github.com/vekhyat/SatQuery-AI"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-2.svg"><img src="./dist/card-2.svg" width="32%" alt="SatQuery-AI. Ask a satellite a question. Change detection, optical against SAR, and a trace of how each answer was formed. Python."></picture></a>
-<a href="https://github.com/vekhyat/Auralis"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-3.svg"><img src="./dist/card-3.svg" width="32%" alt="Auralis. Lossless audio from a link. Search music and download FLAC from a streaming link, in a Go desktop app. Go."></picture></a>
+<a href="https://github.com/vekhyat/lyra"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./dist/lead-narrow-dark.svg"><source media="(max-width: 600px)" srcset="./dist/lead-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./dist/lead-dark.svg"><img src="./dist/lead-light.svg" width="100%" alt="Lyra. The Apple Music player I always wanted on Linux, with hi-res lossless. It got a little popular, and now I look after it properly. Rust, 110 stars, version 0.7.4."></picture></a>
 </p>
 <p align="center">
-<a href="https://github.com/vekhyat/git-guide"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-4.svg"><img src="./dist/card-4.svg" width="48%" alt="git-guide. Git, explained visually. Commands, branches, remotes, and undo. Quick or detailed, fully offline. HTML."></picture></a>
-<a href="https://github.com/vekhyat/agent-hub"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/card-5.svg"><img src="./dist/card-5.svg" width="48%" alt="agent-hub. Agents that start agents. A CLI your coding agent uses to start Claude, Codex and Grok helpers, then collect their reports. Python."></picture></a>
+<a href="https://github.com/vekhyat/SatQuery-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./dist/card-1-dark.svg"><img src="./dist/card-1-light.svg" width="420" alt="SatQuery AI. Ask a satellite a question, and see how it reached the answer. A team project for an ISRO problem statement. Python, 1 star."></picture></a>
+<a href="https://github.com/vekhyat/Auralis"><picture><source media="(prefers-color-scheme: dark)" srcset="./dist/card-2-dark.svg"><img src="./dist/card-2-light.svg" width="420" alt="Auralis. Paste a streaming link, get lossless audio. A desktop app in Go, built on SpotiFLAC. Go, 2 stars, version 1.2.1."></picture></a>
+<a href="https://github.com/vekhyat/git-guide"><picture><source media="(prefers-color-scheme: dark)" srcset="./dist/card-3-dark.svg"><img src="./dist/card-3-light.svg" width="420" alt="Git guide. Git, drawn instead of explained. Commands, branches, remotes, and undo, which is why you came. HTML, 1 star."></picture></a>
+<a href="https://github.com/vekhyat/agent-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="./dist/card-4-dark.svg"><img src="./dist/card-4-light.svg" width="420" alt="agent-hub. Lets one coding agent start others as helpers, hand them tasks, and collect their reports. So, management. Python, 1 star, version 0.2.0."></picture></a>
 </p>
 <!-- pinned:end -->
 
-I'm Vekhyat. I build things to understand the maths and systems underneath them: a food-label scanner for phones, small tools for my Linux desktop, and a satellite-imagery project with a team. Lately I'm reading about theoretical computer science and programming languages.
+### Also on the map
 
-The cards above are my pinned repositories. They redraw themselves every day from whatever I have pinned, so they are always current.
+- [Glide](https://vekhyat.com/projects/glide) is a three-finger swipe between windows, with previews that follow your fingers. Alt+Tab got the same treatment, out of fairness.
+- [Ingradient](https://vekhyat.com/projects/ingradient) reads the label on packaged food and explains it in plain words. Still private, still arguing with decimal points.
+- [PresentProof](https://vekhyat.com/projects/presentproof) is a team-built attendance system that makes it hard to answer for a friend. My part is the face check.
+- [Quota](https://github.com/vekhyat/quota) shows how much Claude, Codex, and Grok I have left. The answer is never enough.
 
-You can find me on my [portfolio](https://vekhyat.com/) and [LinkedIn](https://www.linkedin.com/in/vekhyatjain), or write to [me@vekhyat.com](mailto:me@vekhyat.com).
+### The green squares
 
-## More work
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./dist/calendar-narrow-dark.svg"><source media="(max-width: 600px)" srcset="./dist/calendar-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./dist/calendar-dark.svg"><img src="./dist/calendar-light.svg" width="100%" alt="My GitHub contribution calendar for the last year."></picture></p>
 
-- [Ingradient](https://github.com/vekhyat/ingradient) scans a packaged food's barcode or label and gives a sourced assessment of what's in it. OCR runs on the phone, and your history stays encrypted on the device.
-- [SatQuery AI](https://github.com/vekhyat/SatQuery-AI) answers questions about satellite imagery: change over time, optical against SAR, with a trace of how each answer was reached. A team project for an ISRO problem statement.
-- [Auralis](https://github.com/vekhyat/Auralis) searches for music and downloads lossless audio from a streaming link, in a Go and Wails desktop app. Built on [SpotiFLAC](https://github.com/afkarxyz/SpotiFLAC).
-- [Git Guide](https://github.com/vekhyat/git-guide) is a visual, offline guide to everyday Git: commands, branches, remotes, and undo.
+The greener the square, the more coffee was involved.
 
-## Small desktop tools
+<!-- lately:start -->
+Last seen in [Lyra](https://github.com/vekhyat/lyra/commit/cf4b0ff6ed739ebee5bf4b2b86d7397e2a1fb410) on 28 December. Currently 15 days into a streak, which means nothing, and I check it daily.
+<!-- lately:end -->
 
-- [omarchy-swipe-switcher](https://github.com/vekhyat/omarchy-swipe-switcher) switches windows with a three-finger swipe and shows live previews.
-- [quota](https://github.com/vekhyat/quota) shows Claude, Codex, and Grok limits, usage, and cost in the desktop bar.
-- [agent-hub](https://github.com/vekhyat/agent-hub) lets a coding agent start helpers in visible terminals, hand them tasks, and collect their reports.
+**[vekhyat.com](https://vekhyat.com/)** · [LinkedIn](https://www.linkedin.com/in/vekhyatjain) · [me@vekhyat.com](mailto:me@vekhyat.com)
 
-## Lately
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/lately.svg">
-  <img src="./dist/lately.svg" alt="Three notes on the board: my latest commit, my contribution streak, and my languages by repository count. Refreshed daily." width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./dist/static/ridge.svg">
-  <img src="./dist/ridge.svg" alt="My public GitHub contribution calendar for the last year, drawn as a mountain ridge with a trekker walking the route." width="100%">
-</picture>
-
-<sub>All of this is refreshed daily by a workflow in this repository, from public data only.</sub>
+<sub>Made on Arch, by the way. The pictures redraw themselves every morning, from public data only.</sub>
