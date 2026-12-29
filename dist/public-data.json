@@ -1830,32 +1830,33 @@
     {
       "date": "2026-12-28",
       "level": 3,
-      "count": 80
+      "count": 82
     },
     {
       "date": "2026-12-29",
-      "level": 1,
-      "count": 12
+      "level": 3,
+      "count": 71
     }
   ],
-  "public_repositories": 17,
-  "public_stars": 131,
+  "public_repositories": 18,
+  "public_stars": 133,
   "repository_primary_languages": {
     "Python": 6,
     "Go": 1,
     "C++": 4,
     "HTML": 2,
     "Rust": 2,
+    "Shell": 1,
     "QML": 1
   },
   "pinned": [
     {
-      "name": "lyra",
-      "url": "https://github.com/vekhyat/lyra",
+      "name": "lirel",
+      "url": "https://github.com/vekhyat/lirel",
       "description": "Native Apple Music app for Linux and Windows. Lossless and Hi-Res Lossless Apple Music client and player.",
-      "stars": 114,
+      "stars": 116,
       "language": "Rust",
-      "version": "0.7.6"
+      "version": "0.8.0"
     },
     {
       "name": "SatQuery-AI",
@@ -1892,14 +1893,14 @@
   ],
   "latest_commit": {
     "repo": "lyra",
-    "url": "https://github.com/vekhyat/lyra/commit/f2cb22fa32d123a4aa979e0909f7382bf42ed7b3",
-    "message": "Add an automatic equalizer preamp (#128)",
+    "url": "https://github.com/vekhyat/lyra/commit/43f92f568f8cb45a3cacdd9c61511387e2c8fdb1",
+    "message": "Point to Lirel's new repository",
     "date": "2026-12-29"
   },
   "streaks": {
     "current": 16,
     "longest": 16,
-    "total": 1625,
+    "total": 1686,
     "active_days": 109,
     "busiest_day": "2026-12-14",
     "busiest_count": 118

@@ -6,7 +6,7 @@ The map is a picture of my attention: the deeper a basin, the more of it has gat
 
 <!-- pinned:start -->
 <p align="center">
-<a href="https://github.com/vekhyat/lyra"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./dist/lead-narrow-dark.svg"><source media="(max-width: 600px)" srcset="./dist/lead-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./dist/lead-dark.svg"><img src="./dist/lead-light.svg" width="100%" alt="Lyra. The Apple Music player I always wanted on Linux, with hi-res lossless. It got a little popular, and now I look after it properly. Rust, 114 stars, version 0.7.6."></picture></a>
+<a href="https://github.com/vekhyat/lirel"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./dist/lead-narrow-dark.svg"><source media="(max-width: 600px)" srcset="./dist/lead-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./dist/lead-dark.svg"><img src="./dist/lead-light.svg" width="100%" alt="Lirel. The Apple Music player I always wanted on Linux, with hi-res lossless. It got a little popular, and now I look after it properly. Rust, 116 stars, version 0.8.0."></picture></a>
 </p>
 <p align="center">
 <a href="https://github.com/vekhyat/SatQuery-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./dist/card-1-dark.svg"><img src="./dist/card-1-light.svg" width="420" alt="SatQuery AI. Ask a satellite a question, and see how it reached the answer. A team project for an ISRO problem statement. Python, 1 star."></picture></a>
@@ -30,7 +30,7 @@ The map is a picture of my attention: the deeper a basin, the more of it has gat
 The more purple the square, the more coffee was involved.
 
 <!-- lately:start -->
-Last seen in [Lyra](https://github.com/vekhyat/lyra/commit/f2cb22fa32d123a4aa979e0909f7382bf42ed7b3) on 29 December. Currently 16 days into a streak, which means nothing, and I check it daily.
+Last seen in [lyra](https://github.com/vekhyat/lyra/commit/43f92f568f8cb45a3cacdd9c61511387e2c8fdb1) on 29 December. Currently 16 days into a streak, which means nothing, and I check it daily.
 <!-- lately:end -->
 
 **[vekhyat.com](https://vekhyat.com/)** · [LinkedIn](https://www.linkedin.com/in/vekhyatjain) · [me@vekhyat.com](mailto:me@vekhyat.com)
