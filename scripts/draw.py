@@ -45,7 +45,7 @@ BASINS = [  # name, x, z, depth, spread
     ("Audio", -13, -9, 2.3, 2.5), ("Coffee", 14, -5.5, 1.3, 1.9),
 ]
 # Where each repository stands. Anything newly pinned gets a spot of its own from its name.
-PLACES = {"lyra": (-11.4, -12.4), "agent-hub": (9.2, -4.4), "omarchy-glide": (6.2, 10.2), "satquery-ai": (-6.4, -4.2),
+PLACES = {"lirel": (-11.4, -12.4), "agent-hub": (9.2, -4.4), "omarchy-glide": (6.2, 10.2), "satquery-ai": (-6.4, -4.2),
           "auralis": (-9.9, -5.6), "git-guide": (-7.6, 9.2), "quota": (11.6, 4.6), "spotilossless": (-10.4, -7.0)}
 
 

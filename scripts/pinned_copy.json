@@ -1,7 +1,7 @@
 {
   "_comment": "What each card says, keyed by lowercase repository name. `title` replaces the repository name. Repositories not listed here use their GitHub description. Up to four lines fit; draw.py stops if a text is longer.",
-  "lyra": {
-    "title": "Lyra",
+  "lirel": {
+    "title": "Lirel",
     "text": "The Apple Music player I always wanted on Linux, with hi-res lossless. It got a little popular, and now I look after it properly."
   },
   "agent-hub": {

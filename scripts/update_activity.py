@@ -2,7 +2,7 @@
 
 No dependencies, external service, personal access token, or invented data. GH_TOKEN goes only to
 api.github.com. The file is replaced only once everything has been read. vekhyat.com reads it too,
-for its activity calendar and Lyra's star count, so keep its fields.
+for its activity calendar and Lirel's star count, so keep its fields.
 """
 import argparse
 from collections import Counter
