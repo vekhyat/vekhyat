@@ -6,7 +6,7 @@ The map is a picture of my attention: the deeper a basin, the more of it has gat
 
 <!-- pinned:start -->
 <p align="center">
-<a href="https://github.com/vekhyat/lirel"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./dist/lead-narrow-dark.svg"><source media="(max-width: 600px)" srcset="./dist/lead-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./dist/lead-dark.svg"><img src="./dist/lead-light.svg" width="100%" alt="Lirel. The Apple Music player I always wanted on Linux, with hi-res lossless. It got a little popular, and now I look after it properly. Rust, 121 stars, version 0.8.1."></picture></a>
+<a href="https://github.com/vekhyat/lirel"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./dist/lead-narrow-dark.svg"><source media="(max-width: 600px)" srcset="./dist/lead-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./dist/lead-dark.svg"><img src="./dist/lead-light.svg" width="100%" alt="Lirel. The Apple Music player I always wanted on Linux, with hi-res lossless. It got a little popular, and now I look after it properly. Rust, 128 stars, version 0.8.1."></picture></a>
 </p>
 <p align="center">
 <a href="https://github.com/vekhyat/SatQuery-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./dist/card-1-dark.svg"><img src="./dist/card-1-light.svg" width="420" alt="SatQuery AI. Ask a satellite a question, and see how it reached the answer. A team project for an ISRO problem statement. Python, 1 star."></picture></a>
